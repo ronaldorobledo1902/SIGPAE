@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../SME-SIGPAE-FrontEnd"
+		},
+		{
+			"path": "../../SME-SIGPAE-API"
+		},
+		{
+			"path": "../SERAPs/SERAP"
+		}
+	],
+	"settings": {}
+}
